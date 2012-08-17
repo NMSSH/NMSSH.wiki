@@ -1,1 +1,1 @@
-Welcome to the NMSSH wiki!
+[Build and use in your OSX project](https://github.com/Lejdborg/NMSSH/wiki/Build-and-use-in-your-OSX-project)
