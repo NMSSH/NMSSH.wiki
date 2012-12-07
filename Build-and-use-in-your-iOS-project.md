@@ -1,5 +1,7 @@
 ### Build the framework
 
+To build the project, first run the the installer for **Real framework** in the [iOS Universal Framework](https://github.com/kstenerud/iOS-Universal-Framework) project. This will add a project template to Xcode for working with Static iOS Frameworks.
+
 * Clone git repository or download a ZIP archive (and unzip).
 
 * Open the NMSSH-iOS project in Xcode.
