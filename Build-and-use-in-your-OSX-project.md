@@ -6,7 +6,7 @@
 
 * Click `Product -> Build` or `⌘B`
 
-* Open the `Products` group in the file browser, right click and click `Show in Finder`
+* Open the `Products` group in the file browser, right click `NMSSH.framework` and click `Show in Finder`
 
 ![Show in Finder](http://clients.9muses.se/github/nmssh/show-framework-in-finder.jpg)
 
