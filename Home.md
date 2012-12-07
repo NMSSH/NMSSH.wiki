@@ -1,1 +1,2 @@
 [Build and use in your OSX project](https://github.com/Lejdborg/NMSSH/wiki/Build-and-use-in-your-OSX-project)
+[Build and use in your iOS project](https://github.com/Lejdborg/NMSSH/wiki/Build-and-use-in-your-iOS-project)
