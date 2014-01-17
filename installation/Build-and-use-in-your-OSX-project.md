@@ -12,7 +12,7 @@
 
 ### Use in your project
 
-* Copy `NMSSH.framewework` into your project
+* Copy `NMSSH.framework` into your project
 
 ![Drag into project](http://clients.9muses.se/github/nmssh/drag-into-your-project.png)
 
