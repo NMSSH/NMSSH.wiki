@@ -2,7 +2,7 @@
 
 * Clone git repository or download a ZIP archive (and unzip)
 
-* Open the NMSSH-iOS project in Xcode
+* Open the `NMSSH-iOS.xcodeproj` project in Xcode
 
 * Select `NMSSH Framework` target
 
