@@ -26,4 +26,6 @@
 
 * Then also click the `+` and add `libz.dylib`
 
+![Link libz.dylib](images/iOS-LinkLibz.png)
+
 * Done!
