@@ -6,9 +6,13 @@
 
 * Select `NMSSH Framework` target
 
+![Select target](images/iOS-SelectTarget.png)
+
 * Click `Product -> Build` or `⌘B`
 
 * The framework is located in the `NMSSH\Products` folder
+
+![Locate framework](images/iOS-LocateFramework.png)
 
 ### Use in your project
 
