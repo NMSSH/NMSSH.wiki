@@ -20,7 +20,7 @@
 
 ![Drag into project](images/iOS-AddFramework.png)
 
-* Open `Build Phases` in your project settings and drag `NMSSH.framework` into the group `Link Binary with Libraries`
+* Open `Build Phases` in your project settings and drag `NMSSH.framework` into the group `Link Binary With Libraries`
 
 ![Link framework](images/iOS-LinkBinary.png)
 
