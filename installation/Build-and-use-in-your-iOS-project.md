@@ -24,8 +24,8 @@
 
 ![Link framework](images/iOS-LinkBinary.png)
 
-* Then also click the `+` and add `libz.dylib`
+* Then also click the `+` and add `libz.dylib` and `CFNetwork.framework`
 
-![Link libz.dylib](images/iOS-LinkLibz.png)
+![Link libz.dylib](images/iOS-LinkLibz.png)![Link CFNetwork.framework](images/iOS-LinkCFNetwork.png)
 
 * Done!
