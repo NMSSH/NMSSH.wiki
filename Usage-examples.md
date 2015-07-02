@@ -16,7 +16,7 @@ if (session.isConnected) {
 
         NSArray *remoteFileList = [session.sftp contentsOfDirectoryAtPath:@"/"];
         for (NMSFTPFile *file in remoteFileList) {
-            NSLog("%@", file.filename);
+            NSLog(@"%@", file.filename);
         }
     }
 
